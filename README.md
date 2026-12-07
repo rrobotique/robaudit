@@ -31,5 +31,3 @@ Version ligne de commande : `RobAuditCli.lpi`.
 - Les mots de passe ne sont pas enregistrés.
 
 Contact : rrobotique@proton.me
-# robaudit
-Audit en lecture seule de backups de robots ABB IRC5 / OmniCore (Free Pascal / Lazarus) : constats, rapport HTML, vue 3D, charges, échanges automate.
