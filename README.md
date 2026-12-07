@@ -1,5 +1,7 @@
 # RobAudit
 
+![Vue 3D de RobAudit](screenshot.png)
+
 Audit de backups de robots ABB (IRC5 / OmniCore), écrit en Free Pascal avec Lazarus.
 
 RobAudit lit un backup (dossier, .zip ou .rar) et en tire un bilan complet, sans jamais
